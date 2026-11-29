@@ -1,7 +1,6 @@
-# Question Bank --- Unique Questions
+# Question Bank
 
 ## Câu 1
-
 **Câu hỏi:** Linguists distinguish between communicative and informative
 signals. Why is the phenomenon of 'glossolalia' (speaking in tongues)
 generally categorized as non-communicative in a linguistic sense?
@@ -26,7 +25,6 @@ to function as language.
 **Tham khảo:** What Is Language
 
 ## Câu 2
-
 **Câu hỏi:** Which property of human language allows speakers to talk
 about events that are removed in time and place, such as things that
 happened yesterday or might happen in the future?
@@ -45,7 +43,6 @@ space (distant/imaginary) that aren't physically present.
 **Tham khảo:** Properties of Human Language
 
 ## Câu 3
-
 **Câu hỏi:** Which property of human language is illustrated by our
 ability to combine discrete sounds to form words, and then combine those
 words to create a potentially infinite number of meanings?
@@ -64,7 +61,6 @@ the creation of an infinite vocabulary from limited sounds.
 **Tham khảo:** Properties of Human Language
 
 ## Câu 4
-
 **Câu hỏi:** Which unique property of human language allows speakers to
 use language to reflect on and talk about language itself?
 
@@ -82,7 +78,6 @@ language itself, a feature absent in all animal communication systems.
 **Tham khảo:** Properties of Human Language
 
 ## Câu 5
-
 **Câu hỏi:** Which design feature of language refers to the fact that
 humans are born with a general predisposition for language, but they
 must learn a specific language from a culture?
@@ -101,7 +96,6 @@ interaction and exposure rather than being genetically inherited.
 **Tham khảo:** Properties of Human Language
 
 ## Câu 6
-
 **Câu hỏi:** Human language is characterized by 'duality' (or double
 articulation). How does this property affect the efficiency of the human
 communication system?
@@ -127,7 +121,6 @@ from a tiny inventory of roughly 40 distinct sounds.
 **Tham khảo:** Properties of Human Language
 
 ## Câu 7
-
 **Câu hỏi:** Which of the following scenarios provides the best evidence
 for the property of 'displacement' in human language compared to most
 animal communication?
@@ -152,7 +145,6 @@ their signals are limited to real-world locations
 **Tham khảo:** Properties of Human Language
 
 ## Câu 8
-
 **Câu hỏi:** In the word 'thought', what is the place of articulation
 for the initial consonant sound?
 
@@ -170,7 +162,6 @@ produced by placing the tongue tip between the upper and lower teeth.
 **Tham khảo:** Consonants: Place of Articulation
 
 ## Câu 9
-
 **Câu hỏi:** What is the manner of articulation for the sounds \[m\],
 \[n\], and \[ŋ\]?
 
@@ -187,7 +178,6 @@ allowing air to escape through the nasal cavity.
 **Tham khảo:** Phonetics
 
 ## Câu 10
-
 **Câu hỏi:** What is the phonetic transcription for the word 'measure'?
 
 -   A. \[meʒ.ər\]
@@ -203,7 +193,6 @@ voiced postalveolar fricative, and the schwa liquid combo.
 **Tham khảo:** Vowels: Monophthongs
 
 ## Câu 11
-
 **Câu hỏi:** Which pair of sounds differs only in voicing?
 
 -   A. \[f\] and \[s\]
@@ -219,7 +208,6 @@ voiced postalveolar fricative, and the schwa liquid combo.
 **Tham khảo:** Consonants: Place of Articulation
 
 ## Câu 12
-
 **Câu hỏi:** Which place of articulation involves bringing the lower lip
 into contact with the upper teeth?
 
@@ -237,7 +225,6 @@ restricts airflow to create friction.
 **Tham khảo:** Consonants: Place of Articulation
 
 ## Câu 13
-
 **Câu hỏi:** Which of the following is a glottal consonant in English?
 
 -   A. \[k\]
@@ -253,7 +240,6 @@ glottis.
 **Tham khảo:** Consonants: Place of Articulation
 
 ## Câu 14
-
 **Câu hỏi:** Which sounds are categorized as sonorants?
 
 -   A. Stops and fricatives
@@ -269,7 +255,6 @@ are usually voiced.
 **Tham khảo:** Vowels: Monophthongs
 
 ## Câu 15
-
 **Câu hỏi:** Which phonetic characteristic is shared by all vowels in
 English?
 
@@ -287,7 +272,6 @@ consonants (like /s/ or /p/) where the folds remain open.
 **Tham khảo:** Phonetics
 
 ## Câu 16
-
 **Câu hỏi:** Which consonant sound is described as a voiced alveolar
 lateral liquid?
 
@@ -304,7 +288,6 @@ the tongue.
 **Tham khảo:** Phonetics
 
 ## Câu 17
-
 **Câu hỏi:** The glottal stop \[ʔ\] is often heard in which English
 context?
 
@@ -321,7 +304,6 @@ stop.
 **Tham khảo:** Consonants: Place of Articulation
 
 ## Câu 18
-
 **Câu hỏi:** Which of these is a mid back rounded vowel?
 
 -   A. \[o\]
@@ -336,7 +318,6 @@ stop.
 **Tham khảo:** Phonetics
 
 ## Câu 19
-
 **Câu hỏi:** Which phonetic transcription correctly represents the word
 'bait'?
 
@@ -353,7 +334,6 @@ stop.
 **Tham khảo:** Vowels: Diphthongs
 
 ## Câu 20
-
 **Câu hỏi:** The term 'diphthong' refers to which type of sound?
 
 -   A. A single unchanging vowel sound
@@ -370,7 +350,6 @@ position to another.
 **Tham khảo:** Vowels: Diphthongs
 
 ## Câu 21
-
 **Câu hỏi:** Human language is characterized by 'Productivity' (or
 creativity). How does this property fundamentally differ from animal
 communication systems like those of birds or monkeys?
@@ -395,7 +374,6 @@ and expression.
 **Tham khảo:** Properties of Human Language
 
 ## Câu 22
-
 **Câu hỏi:** The fact that the linguistic form 'dog' has no natural or
 iconic relationship with the four-legged barking animal it describes is
 an example of:
@@ -414,7 +392,6 @@ No physical trait of the creature dictates its linguistic name.
 **Tham khảo:** Properties of Human Language
 
 ## Câu 23
-
 **Câu hỏi:** Which vowel is described as high, front, and unrounded?
 
 -   A. \[u\]
@@ -430,7 +407,6 @@ without rounding the lips.
 **Tham khảo:** Vowels: Monophthongs
 
 ## Câu 24
-
 **Câu hỏi:** How is the vowel in the word 'bat' classified?
 
 -   A. Low, front, unrounded
@@ -446,7 +422,6 @@ mouth for \[æ\].
 **Tham khảo:** Vowels: Monophthongs
 
 ## Câu 25
-
 **Câu hỏi:** Which of these is a low back vowel in American English?
 
 -   A. \[u\]
@@ -462,7 +437,6 @@ mouth for \[æ\].
 **Tham khảo:** Phonetics
 
 ## Câu 26
-
 **Câu hỏi:** What is the 'dark l' \[ɫ\] an example of?
 
 -   A. Nasalization
@@ -478,7 +452,6 @@ giving the /l/ its 'dark' quality at the ends of words.
 **Tham khảo:** Phonological Processes
 
 ## Câu 27
-
 **Câu hỏi:** Which segment is most likely to be affected by 'elision' in
 the phrase 'next door'?
 
@@ -495,7 +468,6 @@ it's in a complex consonant cluster followed by another consonant.
 **Tham khảo:** Phonological Processes
 
 ## Câu 28
-
 **Câu hỏi:** Which of the following is a 'tense' vowel in English
 according to the feature specifications?
 
@@ -512,7 +484,6 @@ and are typically longer than lax vowels.
 **Tham khảo:** Phonology and Phoneme
 
 ## Câu 29
-
 **Câu hỏi:** Under what specific environmental conditions does
 'Flapping' occur in American English?
 
@@ -531,7 +502,6 @@ environment where the following syllable does not carry primary stress.
 **Tham khảo:** Phonological Processes
 
 ## Câu 30
-
 **Câu hỏi:** Which of the following describes a 'regressive
 assimilation' process as evidenced in the source material?
 
@@ -552,7 +522,6 @@ sound to change its place of articulation to dental.
 **Tham khảo:** Phonological Processes
 
 ## Câu 31
-
 **Câu hỏi:** What is the term for a group of sounds in a language that
 share one or more articulatory or acoustic features?
 
@@ -569,7 +538,6 @@ all voiced stops) form a natural class.
 **Tham khảo:** Phonology and Phoneme
 
 ## Câu 32
-
 **Câu hỏi:** In the derivation of the word 'tempest' phonetically as
 \[ˈtʰẽm.pəst\], which sequence of phonological rules is applied to the
 underlying phonemic representation /ˈtem.pɪst/?
@@ -588,7 +556,6 @@ reduced to a schwa.
 **Tham khảo:** Phonological Processes
 
 ## Câu 33
-
 **Câu hỏi:** Which process explains why a child might say \[pʰuk\]
 instead of 'spook'?
 
@@ -607,7 +574,6 @@ aspiration rule.
 **Tham khảo:** Phonological Processes
 
 ## Câu 34
-
 **Câu hỏi:** Which set of sounds constitutes the 'natural class' of
 voiced alveolar segments in English?
 
@@ -624,7 +590,6 @@ alveolar ridge and involve vocal cord vibration.
 **Tham khảo:** Phonology and Phoneme
 
 ## Câu 35
-
 **Câu hỏi:** What is the meaning of the Greek root "graph-"?
 
 -   A. cut
@@ -639,7 +604,6 @@ alveolar ridge and involve vocal cord vibration.
 **Tham khảo:** Word Structure
 
 ## Câu 36
-
 **Câu hỏi:** What is the most elemental unit of grammatical form in a
 language?
 
@@ -656,7 +620,6 @@ represents an arbitrary union of sound and meaning.
 **Tham khảo:** Morphology: Basic Concepts
 
 ## Câu 37
-
 **Câu hỏi:** What is the meaning of the Greek root "meter/metr-"?
 
 -   A. measure
@@ -671,7 +634,6 @@ represents an arbitrary union of sound and meaning.
 **Tham khảo:** Word Structure
 
 ## Câu 38
-
 **Câu hỏi:** What is the meaning of the Greek root "phon-"?
 
 -   A. sound/voice
@@ -686,7 +648,6 @@ represents an arbitrary union of sound and meaning.
 **Tham khảo:** Word Structure
 
 ## Câu 39
-
 **Câu hỏi:** Which of the following is an example of an initialism?
 
 -   A. NASA
@@ -702,7 +663,6 @@ is the definition of an initialism.
 **Tham khảo:** Morphological Formation Processes
 
 ## Câu 40
-
 **Câu hỏi:** In the word 'unsystematic', what is the root?
 
 -   A. Systematic
@@ -718,7 +678,6 @@ added to build the complex word.
 **Tham khảo:** Word Structure
 
 ## Câu 41
-
 **Câu hỏi:** What is the meaning of the Greek root "chron-"?
 
 -   A. small
@@ -733,7 +692,6 @@ added to build the complex word.
 **Tham khảo:** Word Structure
 
 ## Câu 42
-
 **Câu hỏi:** Which of the following is a 'closed class' word?
 
 -   A. Beautiful
@@ -749,7 +707,6 @@ words that provide grammatical information.
 **Tham khảo:** Types of Morphemes
 
 ## Câu 43
-
 **Câu hỏi:** What is the meaning of the Greek root "tele-"?
 
 -   A. under
@@ -764,7 +721,6 @@ words that provide grammatical information.
 **Tham khảo:** Word Structure
 
 ## Câu 44
-
 **Câu hỏi:** Which type of morpheme is used to change the grammatical
 category of a word?
 
@@ -781,7 +737,6 @@ different meanings or word classes.
 **Tham khảo:** Types of Morphemes
 
 ## Câu 45
-
 **Câu hỏi:** Based on the provided material, which of the following best
 defines language in a way that distinguishes it from animal
 communication?
@@ -806,7 +761,6 @@ survival-based signaling found in animals.
 **Tham khảo:** What Is Language
 
 ## Câu 46
-
 **Câu hỏi:** How did the honey-bee communication experiment involving a
 radio tower demonstrate a lack of productivity compared to human
 language?
@@ -831,7 +785,6 @@ productivity.
 **Tham khảo:** Animal Communication
 
 ## Câu 47
-
 **Câu hỏi:** Which word contains the diphthong \[aɪ\]?
 
 -   A. boy
@@ -846,7 +799,6 @@ productivity.
 **Tham khảo:** Consonants: Voicing
 
 ## Câu 48
-
 **Câu hỏi:** What is the common term for the vowel \[ə\]?
 
 -   A. epsilon
@@ -861,7 +813,6 @@ productivity.
 **Tham khảo:** Phonetics
 
 ## Câu 49
-
 **Câu hỏi:** Which phonetic environment typically causes English
 voiceless stops to be aspirated?
 
@@ -879,7 +830,6 @@ position of stressed syllables (e.g., 'pit').
 **Tham khảo:** Consonants: Place of Articulation
 
 ## Câu 50
-
 **Câu hỏi:** Which of these consonants is classified as a velar sound?
 
 -   A. \[s\]
@@ -895,7 +845,6 @@ soft palate or velum.
 **Tham khảo:** Consonants: Place of Articulation
 
 ## Câu 51
-
 **Câu hỏi:** Which of the following correctly describes the sounds /w/
 and /j/ in the articulatory system?
 
@@ -912,7 +861,6 @@ obstruction and move quickly to or from a vowel.
 **Tham khảo:** Phonology and Phoneme
 
 ## Câu 52
-
 **Câu hỏi:** In English phonology, what happens to voiceless stops when
 they occur as the only onset consonant of a stressed syllable?
 
@@ -929,7 +877,6 @@ of air (\[pʰ, tʰ, kʰ\]) in syllable-initial position.
 **Tham khảo:** Phonological Processes
 
 ## Câu 53
-
 **Câu hỏi:** In formal phonological rules, what does the symbol '∅'
 usually represent?
 
@@ -946,7 +893,6 @@ removed from the phonetic string.
 **Tham khảo:** Phonological Processes
 
 ## Câu 54
-
 **Câu hỏi:** Which of these words is most likely to contain a 'syllabic
 consonant' in its typical pronunciation?
 
@@ -963,7 +909,6 @@ making the /n/ the nucleus of the syllable \[bLambdatn̩\].
 **Tham khảo:** Syllable
 
 ## Câu 55
-
 **Câu hỏi:** Which of the following processes created the generic term
 'aspirin' from its original brand name status?
 
@@ -980,7 +925,6 @@ product type over time.
 **Tham khảo:** Morphological Formation Processes
 
 ## Câu 56
-
 **Câu hỏi:** What is the meaning of the Latin root "rupt-"?
 
 -   A. believe
@@ -995,7 +939,6 @@ product type over time.
 **Tham khảo:** Word Structure
 
 ## Câu 57
-
 **Câu hỏi:** According to the principle of compositionality:
 
 -   A. The meaning of a complex word is predictable from the meanings of
@@ -1013,7 +956,6 @@ the meanings of its component parts.
 **Tham khảo:** Word Formation Principles
 
 ## Câu 58
-
 **Câu hỏi:** Which of the following is a 'free morpheme'?
 
 -   A. -est
@@ -1029,7 +971,6 @@ word.
 **Tham khảo:** Types of Morphemes
 
 ## Câu 59
-
 **Câu hỏi:** What is the meaning of the Latin root "tract-"?
 
 -   A. hand
@@ -1044,7 +985,6 @@ word.
 **Tham khảo:** Word Structure
 
 ## Câu 60
-
 **Câu hỏi:** Which of these sentences is grammatically well-formed but
 'semantically uninterpretable' without a specific context?
 
@@ -1061,7 +1001,6 @@ meaningless.
 **Tham khảo:** Syntax: Basic Concepts
 
 ## Câu 61
-
 **Câu hỏi:** What syntactic error is present in the string 'The boy
 found?'
 
@@ -1080,7 +1019,6 @@ be followed by a noun phrase complement.
 **Tham khảo:** Phrase Structure & Tree Diagrams
 
 ## Câu 62
-
 **Câu hỏi:** What is a 'lexical category'?
 
 -   A. A category of words that carry the main content or 'meaning' of a
@@ -1098,7 +1036,6 @@ adverbs.
 **Tham khảo:** Phrase Structure & Tree Diagrams
 
 ## Câu 63
-
 **Câu hỏi:** According to the source material, why can't the sentences
 of a language be stored like a dictionary in our brains?
 
@@ -1117,7 +1054,6 @@ infinitely long and varied sentences from a finite set of rules.
 **Tham khảo:** Syntax: Basic Concepts
 
 ## Câu 64
-
 **Câu hỏi:** What is the primary difference between structural ambiguity
 and lexical ambiguity?
 
@@ -1140,7 +1076,6 @@ definitions.
 **Tham khảo:** Phrase Structure & Tree Diagrams
 
 ## Câu 65
-
 **Câu hỏi:** What does a 'Complementizer Phrase' (CP) typically
 introduce in English?
 
@@ -1157,7 +1092,6 @@ complementizers that head a CP.
 **Tham khảo:** Phrase Structure & Tree Diagrams
 
 ## Câu 66
-
 **Câu hỏi:** In the phrase structure rule S → NP VP, what does the
 symbol 'S' stand for?
 
@@ -1174,7 +1108,6 @@ for the largest unit: the sentence.
 **Tham khảo:** Syntax: Basic Concepts
 
 ## Câu 67
-
 **Câu hỏi:** Which of these is a classic example of a prescriptive
 grammar rule?
 
@@ -1191,7 +1124,6 @@ believed English should mimic Latin structure.
 **Tham khảo:** Syntax: Basic Concepts
 
 ## Câu 68
-
 **Câu hỏi:** In the context of 'constituent analysis', what is a
 'constituent'?
 
@@ -1210,7 +1142,6 @@ VP) rather than on individual words in isolation.
 **Tham khảo:** Deep and Surface Structures
 
 ## Câu 69
-
 **Câu hỏi:** In linguistics, what does the 'descriptive approach' to
 grammar aim to do?
 
@@ -1228,7 +1159,6 @@ speakers actually follow, regardless of formal instruction.
 **Tham khảo:** Syntax: Basic Concepts
 
 ## Câu 70
-
 **Câu hỏi:** Which of the following describes an 'acronym'?
 
 -   A. A word named after a person, like 'sandwich'.
@@ -1246,7 +1176,6 @@ sequence of letter names.
 **Tham khảo:** Morphological Formation Processes
 
 ## Câu 71
-
 **Câu hỏi:** What is the meaning of the Greek root "geo-"?
 
 -   A. earth
@@ -1261,7 +1190,6 @@ sequence of letter names.
 **Tham khảo:** Word Structure
 
 ## Câu 72
-
 **Câu hỏi:** What is the meaning of the Greek root "therm-"?
 
 -   A. work
@@ -1276,7 +1204,6 @@ sequence of letter names.
 **Tham khảo:** Word Structure
 
 ## Câu 73
-
 **Câu hỏi:** The relationship between the sound of a morpheme and its
 meaning is generally considered:
 
@@ -1293,7 +1220,6 @@ represents a young male it must be learned.
 **Tham khảo:** Morphology: Basic Concepts
 
 ## Câu 74
-
 **Câu hỏi:** Why is 'unnever' considered an impossible word in English
 according to morphological constraints?
 
@@ -1312,7 +1238,6 @@ adjectives or verbs) a prefix can attach to.
 **Tham khảo:** Word Formation Principles
 
 ## Câu 75
-
 **Câu hỏi:** Turkish forms reciprocal verbs ("each other") by adding a
 morpheme to a verb stem: sev "love" → seviş "love each other." Given
 that anlaş means "understand each other," which word means "understand"?
@@ -1332,7 +1257,6 @@ base verb meaning "understand."
 **Tham khảo:** Word Structure
 
 ## Câu 76
-
 **Câu hỏi:** In English, the suffix '-er' can be both derivational and
 inflectional. In which word is it inflectional?
 
@@ -1349,7 +1273,6 @@ that does not change the adjective class.
 **Tham khảo:** Types of Morphemes
 
 ## Câu 77
-
 **Câu hỏi:** What is the word order used in the sentence "I am a
 teacher"?
 
@@ -1367,7 +1290,6 @@ pattern is best described as SVC
 **Tham khảo:** Syntax: Basic Concepts
 
 ## Câu 78
-
 **Câu hỏi:** In the sentence 'The boy saw the man with the telescope',
 which interpretation corresponds to the PP being a daughter of the NP
 'the man'?
@@ -1385,7 +1307,6 @@ property of the person being seen.
 **Tham khảo:** Phrase Structure & Tree Diagrams
 
 ## Câu 79
-
 **Câu hỏi:** Which of these is a reason for 'temporary ambiguity' in
 language processing?
 
@@ -1404,7 +1325,6 @@ lead us to an interpretation that fails later.
 **Tham khảo:** Phrase Structure & Tree Diagrams
 
 ## Câu 80
-
 **Câu hỏi:** What is the purpose of 'Phrase Structure Rules'?
 
 -   A. To specify exactly how different syntactic categories can be
@@ -1422,7 +1342,6 @@ sentences by defining what each phrase can contain.
 **Tham khảo:** Phrase Structure & Tree Diagrams
 
 ## Câu 81
-
 **Câu hỏi:** In a phrase structure tree, what does the 'root' node
 represent?
 
@@ -1439,7 +1358,6 @@ constituents of the complete sentence.
 **Tham khảo:** Phrase Structure & Tree Diagrams
 
 ## Câu 82
-
 **Câu hỏi:** In a syntax tree for the sentence 'The boy saw the man',
 which node is the 'mother' of the nodes 'Det' and 'N' in the subject
 phrase?
@@ -1457,7 +1375,6 @@ making it their parent or 'mother' node.
 **Tham khảo:** Syntax: Basic Concepts
 
 ## Câu 83
-
 **Câu hỏi:** When comparing 'Charlie broke the window' and 'The window
 was broken by Charlie', a linguist would say they share the same:
 
@@ -1474,7 +1391,6 @@ relationships between the participants.
 **Tham khảo:** Phrase Structure & Tree Diagrams
 
 ## Câu 84
-
 **Câu hỏi:** Which of the following best defines the linguistic term
 'syntax'?
 
@@ -1493,7 +1409,6 @@ grammar that governs how words are combined into phrases and sentences.
 **Tham khảo:** Syntax: Basic Concepts
 
 ## Câu 85
-
 **Câu hỏi:** Which of the following is a 'phrasal category'?
 
 -   A. Article (Art)
@@ -1509,7 +1424,6 @@ typically a preposition and an NP.
 **Tham khảo:** Phrase Structure & Tree Diagrams
 
 ## Câu 86
-
 **Câu hỏi:** Which set of semantic features correctly defines the word
 "girl"?
 
@@ -1525,7 +1439,6 @@ typically a preposition and an NP.
 **Tham khảo:** Semantic Feature
 
 ## Câu 87
-
 **Câu hỏi:** Which type of meaning refers to the core, objective, and
 dictionary-based meaning of a word?
 
@@ -1542,7 +1455,6 @@ essential components of meaning conveyed by the literal use of a word.
 **Tham khảo:** Meanings
 
 ## Câu 88
-
 **Câu hỏi:** What do we call the relationship between words that
 frequently occur together?
 
@@ -1559,7 +1471,6 @@ frequently occur together naturally.
 **Tham khảo:** Meanings
 
 ## Câu 89
-
 **Câu hỏi:** Which type of antonyms are direct opposites where the
 negative of one implies the other?
 
@@ -1576,7 +1487,6 @@ opposites like alive/dead.
 **Tham khảo:** Meanings
 
 ## Câu 90
-
 **Câu hỏi:** In "The teacher handed the papers to the students," "the
 students" is:
 
@@ -1593,7 +1503,6 @@ the item is the Recipient.
 **Tham khảo:** Semantic Roles
 
 ## Câu 91
-
 **Câu hỏi:** Interpreting "Can you pass the salt?" as a request is the
 study of:
 
@@ -1610,7 +1519,6 @@ contexts beyond literal word meaning.
 **Tham khảo:** Meanings
 
 ## Câu 92
-
 **Câu hỏi:** What term describes the emotional or cultural associations
 attached to a word?
 
@@ -1627,7 +1535,6 @@ reactions to words that may vary among individuals or groups.
 **Tham khảo:** Meanings
 
 ## Câu 93
-
 **Câu hỏi:** In "The bird flew out of the tree," "the tree" is the:
 
 -   A. Source
@@ -1642,7 +1549,6 @@ reactions to words that may vary among individuals or groups.
 **Tham khảo:** Semantic Roles
 
 ## Câu 94
-
 **Câu hỏi:** Chomsky's "Colorless green ideas sleep furiously" proves
 that:
 
@@ -1659,7 +1565,6 @@ semantically nonsensical.
 **Tham khảo:** Meanings
 
 ## Câu 95
-
 **Câu hỏi:** What is the semantic role of the entity that is involved in
 or affected by an action?
 
@@ -1676,7 +1581,6 @@ action or simply being described.
 **Tham khảo:** Semantic Roles
 
 ## Câu 96
-
 **Câu hỏi:** "My car isn't old" does not mean "it is new" because:
 
 -   A. They are hyponyms
@@ -1692,7 +1596,6 @@ necessarily imply the other.
 **Tham khảo:** Meanings
 
 ## Câu 97
-
 **Câu hỏi:** "Head" in "head of a department" is an extension of "head"
 (body part). This is:
 
@@ -1709,7 +1612,6 @@ form.
 **Tham khảo:** Meanings
 
 ## Câu 98
-
 **Câu hỏi:** Which role describes the entity for whose benefit an action
 is performed?
 
@@ -1726,7 +1628,6 @@ action is performed.
 **Tham khảo:** Semantic Roles
 
 ## Câu 99
-
 **Câu hỏi:** Which semantic role provides the temporal setting for an
 event?
 
@@ -1743,7 +1644,6 @@ state happens.
 **Tham khảo:** Semantic Roles
 
 ## Câu 100
-
 **Câu hỏi:** If "the key" is Instrument in "The boy opened the door with
 the key," what is it in "The key opened the door"?
 
@@ -1756,5 +1656,285 @@ the key," what is it in "The key opened the door"?
 
 **Giải thích:** Semantic roles remain the same even when the syntactic
 position changes (Role stability).
+
+**Tham khảo:** Semantic Roles
+
+## Câu 101
+**Câu hỏi:** What does the linguistic term 'syntactic ambiguity' refer to?
+
+- A. When a word is spelled the same way as another word but sounds different.
+- B. When a sentence has more than one possible interpretation due to its structure.
+- C. When a word has two completely unrelated dictionary meanings.
+- D. When a speaker uses a metaphor that is difficult to understand.
+
+**Đáp án đúng:** B. When a sentence has more than one possible interpretation due to its structure.
+
+**Giải thích:** Structural or syntactic ambiguity happens when a sequence of words can be grouped in more than one grammatical way.
+
+**Tham khảo:** Phrase Structure & Tree Diagrams
+
+## Câu 102
+**Câu hỏi:** Which semantic role describes the entity that performs an action?
+
+- A. Instrument
+- B. Theme
+- C. Experiencer
+- D. Agent
+
+**Đáp án đúng:** D. Agent
+
+**Giải thích:** The agent is the entity that intentionally performs the action.
+
+**Tham khảo:** Semantic Roles
+
+## Câu 103
+**Câu hỏi:** "Bank" (financial institution) and "bank" (river side) are:
+
+- A. Metonyms
+- B. Homonyms
+- C. Synonyms
+- D. Hyponyms
+
+**Đáp án đúng:** B. Homonyms
+
+**Giải thích:** Homonyms have the same form (written and spoken) but completely unrelated meanings.
+
+**Tham khảo:** Meanings
+
+## Câu 104
+**Câu hỏi:** In "She gave the book to John," "John" is:
+
+- A. Theme
+- B. Recipient
+- C. Agent
+- D. Experiencer
+
+**Đáp án đúng:** B. Recipient
+
+**Giải thích:** John is the person receiving the book.
+
+**Tham khảo:** Semantic Roles
+
+## Câu 105
+**Câu hỏi:** What is the semantic role of "Mary" in "Mary saw a ghost"?
+
+- A. Experiencer
+- B. Agent
+- C. Instrument
+- D. Theme
+
+**Đáp án đúng:** A. Experiencer
+
+**Giải thích:** Seeing is a perceptual state, not a deliberate action, making Mary an experiencer.
+
+**Tham khảo:** Semantic Roles
+
+## Câu 106
+**Câu hỏi:** What do we call words that sound the same but have different spellings and meanings (e.g., meat/meet)?
+
+- A. Homophones
+- B. Homonyms
+- C. Synonyms
+- D. Polysemes
+
+**Đáp án đúng:** A. Homophones
+
+**Giải thích:** Homophones share pronunciation but differ in spelling and meaning.
+
+**Tham khảo:** Meanings
+
+## Câu 107
+**Câu hỏi:** Which relation is exemplified by "King Crown"?
+
+- A. Polysemy
+- B. Metonymy
+- C. Hyponymy
+- D. Antonymy
+
+**Đáp án đúng:** B. Metonymy
+
+**Giải thích:** Metonymy is based on a close connection in everyday experience (part-whole, container-contents, or symbol-entity).
+
+**Tham khảo:** Meanings
+
+## Câu 108
+**Câu hỏi:** Which semantic role describes the entity used by an agent to perform an action?
+
+- A. Theme
+- B. Location
+- C. Experiencer
+- D. Instrument
+
+**Đáp án đúng:** D. Instrument
+
+**Giải thích:** If an agent uses another entity in performing an action, that other entity fills the role of instrument.
+
+**Tham khảo:** Semantic Roles
+
+## Câu 109
+**Câu hỏi:** Which of the following is an example of a relational antonym pair?
+
+- A. Buy / Sell
+- B. True / False
+- C. Alive / Dead
+- D. Hot / Cold
+
+**Đáp án đúng:** A. Buy / Sell
+
+**Giải thích:** Relational (or converse) antonyms describe the same relationship from opposite perspectives.
+
+**Tham khảo:** Meanings
+
+## Câu 110
+**Câu hỏi:** Which of the following is a "reversive" pair of antonyms?
+
+- A. Big / Small
+- B. Tie / Untie
+- C. Male / Female
+- D. Parent / Child
+
+**Đáp án đúng:** B. Tie / Untie
+
+**Giải thích:** Reversives mean doing the reverse of the other action, not just the negative.
+
+**Tham khảo:** Meanings
+
+## Câu 111
+**Câu hỏi:** What is the mandatory component of every syllable?
+
+- A. Rhyme
+- B. Onset
+- C. Nucleus
+- D. Coda
+
+**Đáp án đúng:** C. Nucleus
+
+**Giải thích:** The nucleus (usually a vowel or syllabic consonant) is the central core that every syllable must have.
+
+**Tham khảo:** Syllable
+
+## Câu 112
+**Câu hỏi:** Which of the following pairs of words represents a 'minimal pair' in English?
+
+- A. Through and Rough
+- B. Seat and Meet
+- C. Sigh and Side
+- D. Pat and Bat
+
+**Đáp án đúng:** D. Pat and Bat
+
+**Giải thích:** These two words differ by exactly one sound in the same position, proving that /p/ and /b/ are distinct phonemes.
+
+**Tham khảo:** Minimal Pairs
+
+## Câu 113
+**Câu hỏi:** In the word 'strength' /streŋθ/, what describes the segment /str/?
+
+- A. An elided segment
+- B. A consonant cluster in the onset
+- C. A complex nucleus
+- D. A complex coda
+
+**Đáp án đúng:** B. A consonant cluster in the onset
+
+**Giải thích:** English allows up to three consonants at the start of a syllable, forming an onset cluster.
+
+**Tham khảo:** Syllable
+
+## Câu 114
+**Câu hỏi:** The term 'morphology' itself consists of how many morphemes?
+
+- A. Four
+- B. Three
+- C. Two
+- D. One
+
+**Đáp án đúng:** C. Two
+
+**Giải thích:** It consists of 'morph' (form) and '-ology' (science of).
+
+**Tham khảo:** Morphology: Basic Concepts
+
+## Câu 115
+**Câu hỏi:** In Isthmus Zapotec, how is the plural formed based on the following example 'zigi' (singular) - 'kazigi’(plural)
+
+- A. By doubling the root word.
+- B. By adding a prefix.
+- C. By adding a suffix.
+- D. By vowel mutation (internal change).
+
+**Đáp án đúng:** B. By adding a prefix.
+
+**Giải thích:** The morpheme 'ka-' is placed at the beginning of nouns to indicate plurality.
+
+**Tham khảo:** Morphological Formation Processes
+
+## Câu 116
+**Câu hỏi:** In the sentence 'The boy saw the man with a telescope', why is it considered structurally ambiguous?
+
+- A. The word 'saw' can mean either 'viewed' or 'a cutting tool'.
+- B. The phrase 'with a telescope' can attach to either the verb phrase or the noun phrase.
+- C. There are two different subjects in the sentence.
+- D. The sentence could be interpreted as either a question or a statement.
+
+**Đáp án đúng:** B. The phrase 'with a telescope' can attach to either the verb phrase or the noun phrase.
+
+**Giải thích:** Depending on the attachment, the telescope is either the instrument used for seeing or an object held by the man.
+
+**Tham khảo:** Phrase Structure & Tree Diagrams
+
+## Câu 117
+**Câu hỏi:** Which phrase structure rule represents the potential for 'recursion' in the English noun phrase?
+
+- A. S → NP VP
+- B. Det → the
+- C. V → found
+- D. NP → Det N PP
+
+**Đáp án đúng:** D. NP → Det N PP
+
+**Giải thích:** Because a PP contains an NP, this rule allows an NP to contain another NP inside it indefinitely.
+
+**Tham khảo:** Syntax: Basic Concepts
+
+## Câu 118
+**Câu hỏi:** "Run" in "The water is running" and "He is running" illustrates:
+
+- A. Polysemy
+- B. Hyponymy
+- C. Homonymy
+- D. Synonymy
+
+**Đáp án đúng:** A. Polysemy
+
+**Giải thích:** Polysemy involves one form having multiple meanings that are related (both involve movement).
+
+**Tham khảo:** Meanings
+
+## Câu 119
+**Câu hỏi:** Identifying "bank" as a river bank during a picnic is based on:
+
+- A. Associative meaning
+- B. Situational context
+- C. Semantic features
+- D. Hyponymy
+
+**Đáp án đúng:** B. Situational context
+
+**Giải thích:** Situational context helps us choose the appropriate meaning for ambiguous words.
+
+**Tham khảo:** Meanings
+
+## Câu 120
+**Câu hỏi:** In "John cut the rope with a razor," what is "a razor"?
+
+- A. Instrument
+- B. Theme
+- C. Agent
+- D. Goal
+
+**Đáp án đúng:** A. Instrument
+
+**Giải thích:** An entity used by an agent to perform an action is an Instrument.
 
 **Tham khảo:** Semantic Roles
